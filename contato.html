@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond Destiny — Contato</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="galeria.css" />
+</head>
+<body>
+
+<!-- NAV  -->
+<nav id="navbar">
+  <a href="galeria.html" class="logo-img"> <img src="img/logoAFbeyonddestiny.png" alt=""></a>
+  <ul class="nav-links">
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="contato.html" class="active">Contato</a></li>
+  </ul>
+  <a href="#formulario" class="nav-cta">Fale Conosco</a>
+  <div class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="galeria.html" onclick="closeMobile()">Galeria</a>
+  <a href="galeria.html#novidades" onclick="closeMobile()">Novidades</a>
+  <a href="contato.html" onclick="closeMobile()">Contato</a>
+  <a href="#formulario" class="btn-primary" onclick="closeMobile()">Fale Conosco</a>
+</div>
+
+<!-- HERO -->
+<div class="contact-hero">
+  <h1>Fale com a Gente</h1>
+  <p>Adoraríamos ouvir você. Tire dúvidas, solicite roteiros ou simplesmente diga olá!</p>
+</div>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<div class="contact-wrapper">
+
+  <!-- INFORMAÇÕES -->
+  <div class="contact-info reveal">
+    <h2>Entre em Contato</h2>
+    <p>Nossa equipe responde em até 24 horas úteis.</p>
+
+    <div class="info-item">
+      <div class="info-icon">📍</div>
+      <div class="info-text">
+        <strong>Endereço</strong>
+        <span>Rodovia Senador José Ermírio de Moraes, 1425 - Jardim Constantino Matucci, Sorocaba - SP, 18087-125</span>
+      </div>
+    </div>
+
+    <div class="info-item">
+      <div class="info-icon">✉️</div>
+      <div class="info-text">
+        <strong>E-mail</strong>
+        <a href="mailto:contato@wandr.com.br">contato@beydest.com.br</a><br>
+        <a href="mailto:suporte@wandr.com.br">suporte@beydest.com.br</a>
+      </div>
+    </div>
+
+    <div class="info-item">
+      <div class="info-icon">📞</div>
+      <div class="info-text">
+        <strong>Telefone</strong>
+        <span>+55 (15) 9999-9999<br>+55 (15) 99999-9999 (WhatsApp)</span>
+      </div>
+    </div>
+
+    
+  </div>
+
+  <!-- FORMULÁRIO -->
+  <div class="contact-form-card reveal" id="formulario">
+    <h2>Envie uma Mensagem</h2>
+    <p>Preencha o formulário abaixo e retornaremos o mais breve possível.</p>
+
+    <form id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nome">Nome *</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Seu nome completo"
+            required
+            minlength="3"
+            pattern="[A-Za-zÀ-ÿ\s]{3,}"
+          />
+        </div>
+        <div class="form-group">
+          <label for="empresa">Empresa</label>
+          <input
+            type="text"
+            id="empresa"
+            name="empresa"
+            placeholder="Nome da empresa (opcional)"
+          />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="seu@email.com"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="telefone">Telefone *</label>
+          <input
+            type="tel"
+            id="telefone"
+            name="telefone"
+            placeholder="(11) 99999-9999"
+            required
+            pattern="\(?\d{2}\)?[\s\-]?\d{4,5}[\-\s]?\d{4}"
+          />
+        </div>
+      </div>
+
+      <div class="form-group full">
+        <label for="assunto">Assunto *</label>
+        <input
+          type="text"
+          id="assunto"
+          name="assunto"
+          placeholder="Como podemos ajudar?"
+          required
+          minlength="5"
+        />
+      </div>
+
+      <div class="form-group full">
+        <label for="mensagem">Mensagem *</label>
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          placeholder="Escreva sua mensagem aqui..."
+          required
+          minlength="20"
+        ></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-send">Enviar Mensagem ✈</button>
+        <button type="reset" class="btn-clear">Limpar</button>
+      </div>
+
+      <div class="form-success" id="formSuccess">
+        ✅ Mensagem enviada com sucesso! Entraremos em contato em breve.
+      </div>
+    </form>
+  </div>
+
+</div>
+
+<!-- MAPA -->
+<div class="contact-map reveal">
+  <h3>📍 Nossa Localização</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2176.085729199788!2d-47.43109237979388!3d-23.47036844612541!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf5fe2a6c6f25d%3A0xd970be85f3c967da!2sUniFacens!5e0!3m2!1spt-BR!2sbr!4v1780630721944!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+<!--  FOOTER -->
+<footer>
+  <p>Projeto desenvolvido para a AF - Linguagens de Programação.</p>
+  <p>Aluno 1: Bianca França Marques: 250784</p>
+  <p>Aluno 2: Nome completo - RA: XXXXX</p>
+  <p>2026 - Projeto acadêmico sem fins comerciais.</p>
+</footer>
+
+<!-- BACK TO TOP  -->
+<button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+<script>
+  /* NAV SCROLL  */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+    document.getElementById('backTop').classList.toggle('visible', window.scrollY > 300);
+  });
+
+  /* MOBILE NAV  */
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => mobileNav.classList.toggle('open'));
+  function closeMobile() { mobileNav.classList.remove('open'); }
+
+  /* BACK TO TOP */
+  document.getElementById('backTop').addEventListener('click', () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  );
+
+  /* REVEAL ON SCROLL */
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 100);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
+
+  /* FORMULÁRIO: submit e reset */
+  const form = document.getElementById('contactForm');
+  const successMsg = document.getElementById('formSuccess');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    successMsg.classList.add('show');
+    form.reset();
+    setTimeout(() => successMsg.classList.remove('show'), 5000);
+  });
+
+  form.addEventListener('reset', () => {
+    successMsg.classList.remove('show');
+  });
+</script>
+</body>
+</html>

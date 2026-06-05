@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond Destiny</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="galeria.css" />
+</head>
+<body>
+
+<!--  NAV  -->
+<nav id="navbar">
+  <a href="#" class="nav-logo"><img class="logo-img" src="img/logoAFbeyonddestiny.png" alt=""></a>
+  <ul class="nav-links">
+    <li><a href="#galeria" class="active">Galeria</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+  <a href="#" class="nav-cta">Planejar Viagem</a>
+  <div class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#galeria" onclick="closeMobile()">Galeria</a>
+  <a href="index.html" onclick="closeMobile()">Home</a>
+  <a href="#lancamentos" onclick="closeMobile()">Lançamentos</a>
+  <a href="#" onclick="closeMobile()">Destinos</a>
+  <a href="#" class="btn-primary" onclick="closeMobile()">Planejar Viagem</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">Galeria de<br><em>Viagens</em></h1>
+    <p class="hero-sub">Destinos deslumbrantes, histórias autênticas.
+    <div class="hero-actions">
+      <a href="#galeria" class="btn-primary">Ver Galeria</a>
+      <a href="destinos.html" class="btn-ghost">Destinos mais populares</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── GALERIA ── -->
+<section id="galeria">
+  <div class="section-header">
+    <p class="section-label">Galeria</p>
+    <h2 class="section-title">Destinos que<br><em>Inspiram</em></h2>
+    <p class="section-desc">Da selva amazônica às praias cristalinas.</p>
+  </div>
+
+  <div class="filter-bar" id="filterBar">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="praia">Praia</button>
+    <button class="filter-btn" data-filter="montanha">Montanha</button>
+    <button class="filter-btn" data-filter="cidade">Cidade</button>
+    <button class="filter-btn" data-filter="natureza">Natureza</button>
+    <button class="filter-btn" data-filter="cultura">Cultura</button>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item g1 reveal" data-cat="praia"
+         data-src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=900&auto=format&fit=crop"
+         data-caption="Fernando de Noronha — A joia do Atlântico Sul">
+      <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=900&auto=format&fit=crop"
+           alt="Praia paradisíaca de Fernando de Noronha com águas turquesa e morros ao fundo" />
+      <span class="gallery-tag">Praia</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Fernando de Noronha</div>
+          <div class="region">Pernambuco, Brasil</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g2 reveal" data-cat="cidade"
+         data-src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=900&auto=format&fit=crop"
+         data-caption="Rio de Janeiro — Cidade Maravilhosa vista do Cristo Redentor">
+      <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=900&auto=format&fit=crop"
+           alt="Vista panorâmica do Rio de Janeiro com o Pão de Açúcar e a baía de Guanabara" />
+      <span class="gallery-tag">Cidade</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Rio de Janeiro</div>
+          <div class="region">Rio de Janeiro, Brasil</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g3 reveal" data-cat="natureza"
+         data-src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&auto=format&fit=crop"
+         data-caption="Chapada Diamantina — Vale das Cataratas">
+      <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&auto=format&fit=crop"
+           alt="Cachoeira exuberante em meio à vegetação densa da Chapada Diamantina, Bahia" />
+      <span class="gallery-tag">Natureza</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Chapada Diamantina</div>
+          <div class="region">Bahia, Brasil</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g4 reveal" data-cat="montanha"
+         data-src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop"
+         data-caption="Patagônia — Torres del Paine ao amanhecer">
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop"
+           alt="Torres del Paine cobertas de neve na Patagônia chilena ao amanhecer" />
+      <span class="gallery-tag">Montanha</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Torres del Paine</div>
+          <div class="region">Patagônia, Chile</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g5 reveal" data-cat="cultura"
+         data-src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=900&auto=format&fit=crop"
+         data-caption="Marrocos — Os souks de Marrakech">
+      <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=900&auto=format&fit=crop"
+           alt="Vielas coloridas e movimentadas do mercado medieval de Marrakech, Marrocos" />
+      <span class="gallery-tag">Cultura</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Marrakech</div>
+          <div class="region">Marrocos, África</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g6 reveal" data-cat="praia"
+         data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&auto=format&fit=crop"
+         data-caption="Maldivas — Bangalô sobre o oceano">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&auto=format&fit=crop"
+           alt="Bangalô de luxo sobre lagoa cristalina azul-turquesa nas Maldivas" />
+      <span class="gallery-tag">Praia</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Maldivas</div>
+          <div class="region">Oceano Índico</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g7 reveal" data-cat="cidade"
+         data-src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=900&auto=format&fit=crop"
+         data-caption="Paris — A Cidade Luz ao entardecer">
+      <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=900&auto=format&fit=crop"
+           alt="Vista da Torre Eiffel iluminada refletida no Rio Sena ao entardecer em Paris" />
+      <span class="gallery-tag">Cidade</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Paris</div>
+          <div class="region">Île-de-France, França</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item g8 reveal" data-cat="natureza"
+         data-src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=900&auto=format&fit=crop"
+         data-caption="Aurora Boreal — Islândia em toda a sua magia">
+      <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=900&auto=format&fit=crop"
+           alt="Aurora boreal de tons verdes e roxos sobre paisagem nevada na Islândia" />
+      <span class="gallery-tag">Natureza</span>
+      <div class="overlay">
+        <div class="overlay-info">
+          <div class="place">Aurora Boreal</div>
+          <div class="region">Islândia</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── NEWSLETTER ── -->
+<div class="newsletter">
+  <h2>Receba Destinos<br>Inspiradores na sua Caixa</h2>
+  <p>Novidades, promoções exclusivas e roteiros especiais todo mês.</p>
+  <div class="nl-form">
+    <input type="email" placeholder="Seu melhor e-mail..." aria-label="E-mail para newsletter" />
+    <button type="button">Inscrever ✈</button>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>Projeto desenvolvido para a AF - Linguagens de Programação.</p>
+  <p>Aluno 1: Bianca França Marques: 250784</p>
+  <p>Aluno 2: Nome completo - RA: XXXXX</p>
+  <p>2026 - Projeto acadêmico sem fins comerciais.</p>
+</footer>
+
+<!-- ── LIGHTBOX ── -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">✕</button>
+  <img src="" alt="" id="lightboxImg" />
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<!-- ── BACK TO TOP ── -->
+<button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+<script src="galeria.js"></script>
+</body>
+</html>

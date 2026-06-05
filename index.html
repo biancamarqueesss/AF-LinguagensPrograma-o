@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond Destiny — Início</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="galeria.css" />
+</head>
+<body>
+
+<!-- HEADER / NAV -->
+<header>
+  <nav id="navbar" aria-label="Navegação principal">
+    <a href="index.html" class="logo-img" aria-label="WANDR — Página inicial"><img src="img/logoAFbeyonddestiny.png" alt=""></a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <a href="contato.html" class="nav-cta">Planejar Viagem</a>
+    <div class="hamburger" id="hamburger" aria-label="Abrir menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html"            onclick="closeMobile()">Home</a>
+    <a href="galeria.html"          onclick="closeMobile()">Galeria</a>
+    <a href="contato.html"          onclick="closeMobile()">Contato</a>
+    <a href="contato.html" class="btn-primary" onclick="closeMobile()">Planejar Viagem</a>
+  </div>
+</header>
+
+<main>
+
+  <!--  CARROSSEL   -->
+  <section class="carousel" aria-label="Destaques em carrossel">
+    <div class="carousel-track" id="carouselTrack">
+
+      <article class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=1600&auto=format&fit=crop"
+             alt="Vista aérea de ilha tropical cercada por mar azul-turquesa" />
+        <div class="carousel-caption">
+          <span class="tag">✦ Destaque da Temporada</span>
+          <h2>Descubra o<br><em>Paraíso</em></h2>
+          <p>Praias cristalinas, paisagens de tirar o fôlego e experiências que ficam para sempre na memória.</p>
+          <div class="carousel-btns">
+            <a href="galeria.html" class="btn-primary">Ver Galeria</a>
+            <a href="contato.html" class="btn-ghost">Planejar Viagem</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600&auto=format&fit=crop"
+             alt="Torres del Paine ao amanhecer com reflexo no lago gelado da Patagônia" />
+        <div class="carousel-caption">
+          <span class="tag">✦ Aventura & Natureza</span>
+          <h2>Montanhas<br><em>Eternas</em></h2>
+          <p>Trekking, paisagens vulcânicas e a grandiosidade da Patagônia esperando por você.</p>
+          <div class="carousel-btns">
+            <a href="galeria.html#lancamentos" class="btn-primary">Ver Roteiros</a>
+            <a href="contato.html" class="btn-ghost">Saiba Mais</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=1600&auto=format&fit=crop"
+             alt="Aurora boreal de tons verdes iluminando o céu noturno sobre lago gelado na Islândia" />
+        <div class="carousel-caption">
+          <span class="tag">✦ Experiência Única</span>
+          <h2>Luzes do<br><em>Norte</em></h2>
+          <p>Fenômenos naturais raros, invernos mágicos e destinos que parecem de outro mundo.</p>
+          <div class="carousel-btns">
+            <a href="galeria.html" class="btn-primary">Explorar</a>
+            <a href="contato.html" class="btn-ghost">Fale Conosco</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Setas -->
+    <button class="carousel-arrow prev" id="prevArrow" aria-label="Slide anterior">&#8592;</button>
+    <button class="carousel-arrow next" id="nextArrow" aria-label="Próximo slide">&#8594;</button>
+
+    <!-- Dots -->
+    <div class="carousel-dots" role="tablist" aria-label="Navegação do carrossel">
+      <button role="tab" aria-label="Slide 1"></button>
+      <button role="tab" aria-label="Slide 2"></button>
+      <button role="tab" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ── INTRO BAND ── -->
+  <section class="intro-band" aria-labelledby="intro-title">
+    <p class="eyebrow">Intro</p>
+    <h2 id="intro-title">
+      Transformamos sonhos em roteiros inesquecíveis,<br>
+      combinando expertise e paixão por viagens.
+    </h2>
+    <div class="intro-cards">
+
+      <article class="intro-card reveal">
+        <div class="ic-icon">🌍</div>
+        <h3>Sobre Nós</h3>
+        <p>Mais de 10 anos levando viajantes aos destinos mais incríveis do mundo com segurança e conforto.</p>
+        <a href="#sobre">Saiba mais →</a>
+      </article>
+
+      <article class="intro-card reveal">
+        <div class="ic-icon">🗺️</div>
+        <h3>Nossos Serviços</h3>
+        <p>Roteiros personalizados, transfers, hospedagens curadas e suporte 24/7 durante toda a viagem.</p>
+        <a href="galeria.html#lancamentos">Ver serviços →</a>
+      </article>
+
+      <article class="intro-card reveal">
+        <div class="ic-icon">✉️</div>
+        <h3>Fale Conosco</h3>
+        <p>Nossa equipe está pronta para montar o roteiro perfeito para você, do jeito que você sempre sonhou.</p>
+        <a href="contato.html">Entre em contato →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── ABOUT SPLIT ── -->
+  <section class="about-split" id="sobre" aria-labelledby="about-title">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=900&auto=format&fit=crop"
+           alt="Profissional de turismo planejando roteiro de viagem com mapas e laptop em escritório moderno" />
+    </div>
+    <div class="about-content reveal">
+      <span class="eyebrow">✦ Quem Somos</span>
+      <h2 id="about-title">A Agência que<br><em>Entende</em> Você</h2>
+      <p>
+        Somos especialistas em transformar ideias em experiências reais.
+        Nossa equipe percorre o mundo para trazer roteiros exclusivos,
+        alojamentos com personalidade e dicas que você não encontra em lugar nenhum.
+      </p>
+
+      <div class="accordion-item open">
+        <button class="accordion-btn" aria-expanded="true">
+          <span>Negócios & Corporate</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Soluções completas para viagens corporativas: gestão de grupos, eventos internacionais e programas de incentivo.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-btn" aria-expanded="false">
+          <span>Finanças & Pacotes</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Parcelamento em até 12x, seguro viagem incluso e monitoramento de preços para você economizar ao máximo.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-btn" aria-expanded="false">
+          <span>Planejamento Personalizado</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>Cada roteiro é montado do zero conforme seus interesses, datas e orçamento — nada de pacotes genéricos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DESTAQUES ── -->
+  <section class="highlights" aria-labelledby="highlights-title">
+    <div class="section-header reveal">
+      <p class="section-label">✦ Destaques</p>
+      <h2 class="section-title" id="highlights-title">O Que Está<br><em>em Alta</em></h2>
+      <p class="section-desc">Destinos e experiências escolhidos a dedo pela nossa equipe este mês.</p>
+    </div>
+
+    <div class="highlights-grid">
+
+      <article class="highlight-card reveal">
+        <div class="hc-img">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop"
+               alt="Praia de águas transparentes nas Maldivas com bangalôs sobre o mar ao fundo" />
+          <span class="hc-badge">🏖 Praia</span>
+        </div>
+        <div class="hc-body">
+          <h3>Maldivas — Paz Absoluta</h3>
+          <p>Recifes virgens, bangalôs sobre a lagoa e silêncio reparador. O destino perfeito para desconectar.</p>
+        </div>
+        <div class="hc-footer">
+          <span>A partir de R$ 18.500</span>
+          <a href="galeria.html#lancamentos">Ver roteiro →</a>
+        </div>
+      </article>
+
+      <article class="highlight-card reveal">
+        <div class="hc-img">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&auto=format&fit=crop"
+               alt="Torre Eiffel iluminada à noite refletindo no Rio Sena em Paris" />
+          <span class="hc-badge">🏙 Cidade</span>
+        </div>
+        <div class="hc-body">
+          <h3>Paris — A Cidade Luz</h3>
+          <p>Museus, bistrôs, moda e arquitetura. Paris nunca sai de moda — e continua encantando a cada visita.</p>
+        </div>
+        <div class="hc-footer">
+          <span>A partir de R$ 12.200</span>
+          <a href="galeria.html#lancamentos">Ver roteiro →</a>
+        </div>
+      </article>
+
+      <article class="highlight-card reveal">
+        <div class="hc-img">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&auto=format&fit=crop"
+               alt="Elefante e girafas ao pôr do sol no Serengeti durante safari na Tanzânia" />
+          <span class="hc-badge">🌍 Safari</span>
+        </div>
+        <div class="hc-body">
+          <h3>Tanzânia — Grande Migração</h3>
+          <p>9 dias entre o Serengeti e o Ngorongoro para ver a natureza no seu estado mais puro e selvagem.</p>
+        </div>
+        <div class="hc-footer">
+          <span>A partir de R$ 31.200</span>
+          <a href="galeria.html#lancamentos">Ver roteiro →</a>
+        </div>
+      </article>
+
+      <article class="highlight-card reveal">
+        <div class="hc-img">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop"
+               alt="Baía cristalina de Fernando de Noronha com tartaruga visível sob as águas" />
+          <span class="hc-badge">🇧🇷 Brasil</span>
+        </div>
+        <div class="hc-body">
+          <h3>Fernando de Noronha</h3>
+          <p>O arquipélago mais famoso do Brasil guarda praias intocadas e uma biodiversidade marinha extraordinária.</p>
+        </div>
+        <div class="hc-footer">
+          <span>A partir de R$ 8.900</span>
+          <a href="galeria.html#lancamentos">Ver roteiro →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── CTA GALERIA ── -->
+  <section class="cta-gallery" aria-labelledby="cta-gallery-title">
+    <div class="cta-gallery-bg" aria-hidden="true"></div>
+    <div class="cta-gallery-content reveal">
+      <p class="eyebrow">✦ Galeria de Destinos</p>
+      <h2 id="cta-gallery-title">Veja Todos os<br><em>Destinos</em></h2>
+      <p>
+        Nossa galeria reúne os lugares mais lindos do mundo — com fotos reais,
+        informações e inspiração para a sua próxima aventura.
+      </p>
+      <div class="cta-btns">
+        <a href="galeria.html" class="btn-primary">Explorar Galeria</a>
+        <a href="galeria.html#lancamentos" class="btn-ghost">Ver Lançamentos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA CONTATO ── -->
+  <section class="cta-contact reveal" aria-labelledby="cta-contact-title">
+    <div class="cta-contact-text">
+      <h2 id="cta-contact-title">Pronto para sua<br>Próxima Aventura?</h2>
+      <p>
+        Nossa equipe está aqui para transformar seu destino dos sonhos em realidade.
+        Entre em contato e receba um roteiro personalizado gratuitamente.
+      </p>
+    </div>
+    <div class="cta-contact-action">
+      <a href="contato.html" class="btn-primary">Falar com Especialista</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <p>Projeto desenvolvido para a AF - Linguagens de Programação.</p>
+  <p>Aluno 1: Bianca França Marques: 250784</p>
+  <p>Aluno 2: Nome completo - RA: XXXXX</p>
+  <p>2026 - Projeto acadêmico sem fins comerciais.</p>
+</footer>
+
+<!-- ── BACK TO TOP ── -->
+<button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+<script src="home.js"></script>
+</body>
+</html>
