@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="galeria.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -28,12 +28,11 @@
 <div class="mobile-nav" id="mobileNav">
   <a href="#galeria" onclick="closeMobile()">Galeria</a>
   <a href="index.html" onclick="closeMobile()">Home</a>
-  <a href="#lancamentos" onclick="closeMobile()">Lançamentos</a>
   <a href="#" onclick="closeMobile()">Destinos</a>
   <a href="#" class="btn-primary" onclick="closeMobile()">Planejar Viagem</a>
 </div>
 
-<!-- ── HERO ── -->
+<!-- HERO -->
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-grain"></div>
@@ -48,7 +47,7 @@
 </section>
 
 
-<!-- ── GALERIA ── -->
+<!-- GALERIA -->
 <section id="galeria">
   <div class="section-header">
     <p class="section-label">Galeria</p>
@@ -67,6 +66,7 @@
 
   <div class="gallery-grid" id="galleryGrid">
     <div class="gallery-item g1 reveal" data-cat="praia"
+    data-src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=900&auto=format&fit=crop"
          data-caption="Fernando de Noronha — A joia do Atlântico Sul">
       <img src="img/Topo-Fernando-de-Noronha.jpg"
            alt="Praia paradisíaca de Fernando de Noronha com águas turquesa e morros ao fundo" />
@@ -94,9 +94,10 @@
     </div>
 
     <div class="gallery-item g3 reveal" data-cat="natureza"
+    data-src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&auto=format&fit=crop"
          data-caption="Chapada Diamantina — Vale das Cataratas">
       <img src="img/chapada-diamantina.jpg"
-           alt="Cachoeira exuberante em meio à vegetação densa da Chapada Diamantina, Bahia" />
+           alt="Chapada Diamantina, Bahia" />
       <span class="gallery-tag">Natureza</span>
       <div class="overlay">
         <div class="overlay-info">
@@ -109,8 +110,8 @@
     <div class="gallery-item g4 reveal" data-cat="montanha"
          data-src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop"
          data-caption="Patagônia — Torres del Paine ao amanhecer">
-      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop"
-           alt="Torres del Paine cobertas de neve na Patagônia chilena ao amanhecer" />
+      <img src="img/torres-del-paine.jfif"
+           alt="Torres del Paine" />
       <span class="gallery-tag">Montanha</span>
       <div class="overlay">
         <div class="overlay-info">
@@ -123,8 +124,8 @@
     <div class="gallery-item g5 reveal" data-cat="cultura"
          data-src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=900&auto=format&fit=crop"
          data-caption="Marrocos — Os souks de Marrakech">
-      <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=900&auto=format&fit=crop"
-           alt="Vielas coloridas e movimentadas do mercado medieval de Marrakech, Marrocos" />
+      <img src="img/marrocos.jfif"
+           alt="Marrocos" />
       <span class="gallery-tag">Cultura</span>
       <div class="overlay">
         <div class="overlay-info">
@@ -137,8 +138,8 @@
     <div class="gallery-item g6 reveal" data-cat="praia"
          data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&auto=format&fit=crop"
          data-caption="Maldivas — Bangalô sobre o oceano">
-      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&auto=format&fit=crop"
-           alt="Bangalô de luxo sobre lagoa cristalina azul-turquesa nas Maldivas" />
+      <img src="img/maldivas.jfif"
+           alt=" Maldivas" />
       <span class="gallery-tag">Praia</span>
       <div class="overlay">
         <div class="overlay-info">
@@ -151,8 +152,8 @@
     <div class="gallery-item g7 reveal" data-cat="cidade"
          data-src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=900&auto=format&fit=crop"
          data-caption="Paris — A Cidade Luz ao entardecer">
-      <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=900&auto=format&fit=crop"
-           alt="Vista da Torre Eiffel iluminada refletida no Rio Sena ao entardecer em Paris" />
+      <img src="img/torreeiffel.jfif"
+           alt="Vista da Torre Eiffel " />
       <span class="gallery-tag">Cidade</span>
       <div class="overlay">
         <div class="overlay-info">
@@ -165,8 +166,8 @@
     <div class="gallery-item g8 reveal" data-cat="natureza"
          data-src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=900&auto=format&fit=crop"
          data-caption="Aurora Boreal — Islândia em toda a sua magia">
-      <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=900&auto=format&fit=crop"
-           alt="Aurora boreal de tons verdes e roxos sobre paisagem nevada na Islândia" />
+      <img src="img/auroraboreal.jfif"
+           alt="Aurora boreal " />
       <span class="gallery-tag">Natureza</span>
       <div class="overlay">
         <div class="overlay-info">
@@ -179,7 +180,7 @@
 </section>
 
 
-<!-- ── NEWSLETTER ── -->
+<!-- NEWSLETTER  -->
 <div class="newsletter">
   <h2>Receba Destinos<br>Inspiradores na sua Caixa</h2>
   <p>Novidades, promoções exclusivas e roteiros especiais todo mês.</p>
