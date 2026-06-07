@@ -1,16 +1,17 @@
 # Nome do Projeto
-
+BEYOND DESTINY
 ## Tema
-Descrição do tema escolhido.
+Beyond Destiny é um site de viagens criado para inspirar e conectar pessoas aos destinos mais incríveis do mundo. Descubra lugares inesquecíveis, explore diferentes culturas e encontre experiências únicas para transformar cada viagem em uma aventura além dos seus sonhos.
 
 ## Integrantes
-- Nome completo - RA
-- Nome completo - RA
+- Bianca França Marques: 250784
+- Alex Francisco de Camargo - RA: 251811
 
 ## Páginas do Projeto
 - Home
 - Galeria
 - Contato
+- Destinos mais populares
 
 ## Tecnologias Utilizadas
 - HTML5
@@ -28,4 +29,4 @@ Descrição do tema escolhido.
 - Animações CSS/JS
 
 ## Link do Repositório
-Inserir o link do GitHub.
+https://github.com/biancamarqueesss/AF-LinguagensPrograma-o.git
